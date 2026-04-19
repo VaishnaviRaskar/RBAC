@@ -1,0 +1,117 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 2rem 1rem;
+}
+
+.dashboard-card {
+  max-width: 64rem;
+  margin: 0 auto;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  padding: 2rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.logout-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  text-decoration: none;
+  color: white;
+  background: #dc2626;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+.logout-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.dashboard-info {
+  margin-bottom: 2rem;
+}
+
+.dashboard-info p {
+  font-size: 1.125rem;
+  color: #374151;
+}
+
+.role-badge {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.content-section {
+  margin-bottom: 2rem;
+}
+
+.user-card, .admin-card {
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.user-card {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+}
+
+.admin-card {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.user-card .card-title {
+  color: #065f46;
+}
+
+.admin-card .card-title {
+  color: #991b1b;
+}
+
+.card-content {
+  color: #374151;
+}
+
+.card-content p {
+  margin-bottom: 0.5rem;
+}
